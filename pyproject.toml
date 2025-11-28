@@ -1,5 +1,5 @@
 [project]
-name = "jewish_library"
+name = "iflow-mcp_jewish_library"
 version = "0.1.0"
 description = "the jewish library, accessible to LLMs "
 readme = "README.md"
